@@ -1,0 +1,30 @@
+# HTTP client
+httpx[asyncio]==0.27.0
+
+# YouTube scraping (no API key needed)
+yt-dlp>=2024.5.1
+
+# PostgreSQL
+asyncpg==0.29.0
+
+# Configuration
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+python-dotenv==1.0.1
+
+# CLI & output
+click==8.1.7
+rich==13.7.1
+
+# Retry & resilience
+tenacity==8.2.3
+
+# Language detection
+langdetect==1.0.9
+
+# Data export
+datasets>=2.19.0
+
+# Utilities
+python-dateutil==2.9.0
+aiofiles==23.2.1
